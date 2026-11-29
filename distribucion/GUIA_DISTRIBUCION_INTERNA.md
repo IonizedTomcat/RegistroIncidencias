@@ -9,6 +9,30 @@ A continuación se describe el que se implementó y los pasos para el que requie
 
 ---
 
+## ✅ Canal publicado y verificado (resultado real)
+
+| Concepto | URL activa | Verificación |
+|---|---|---|
+| **Repositorio** | <https://github.com/IonizedTomcat/RegistroIncidencias> | `HTTP 200` |
+| **Release v1.0** (con *Release Notes*) | <https://github.com/IonizedTomcat/RegistroIncidencias/releases/tag/v1.0> | `HTTP 200` |
+| **Enlace HTTPS directo de descarga** | <https://github.com/IonizedTomcat/RegistroIncidencias/releases/download/v1.0/app-release.apk> | `HTTP 200` · 2,534,843 bytes · ZIP/`PK` correcto, descargado **sin credenciales** |
+
+> GitHub entrega estos enlaces sobre **HTTPS con certificado de CA de confianza pública**, por lo que los
+> evaluadores no ven ningún aviso de certificado (a diferencia del servidor autofirmado local).
+
+**Evidencia de la descarga anónima:**
+
+```
+200  2534843   .../releases/download/v1.0/app-release.apk
+descargado: 2534843 bytes  (esperado 2534843)   coincide: True
+cabecera ZIP/APK: PK       (correcto)
+```
+
+**Pendiente únicamente de los evaluadores:** las capturas del correo de invitación y de la instalación en
+cada uno de los 3 dispositivos (no es reproducible sin sus equipos).
+
+---
+
 ## Opción A (implementada y verificada aquí): servidor HTTPS propio
 
 ### 1. Estructura
