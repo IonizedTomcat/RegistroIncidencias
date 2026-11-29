@@ -30,3 +30,7 @@ keystore.properties
 # Informes de pruebas generados
 app/build/reports/
 app/build/test-results/
+
+# Clave privada del servidor HTTPS de distribucion (NUNCA se publica)
+distribucion/servidor_https/clave.pem
+*.pem

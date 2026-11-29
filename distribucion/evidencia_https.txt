@@ -1,0 +1,23 @@
+====================================================================
+ EVIDENCIA DEL CANAL DE DISTRIBUCION INTERNA - SERVIDOR HTTPS PROPIO
+ Practica 2 · Tema 3.3 · Actividad 2
+ Fecha: 29/11/2026   Puerto: 8443   Servidor: servidor_https.py
+ Certificado: autofirmado CN=localhost (RSA 2048, 365 dias)
+====================================================================
+== 1. Handshake TLS (politica minima TLS 1.2) ==
+   protocolo      : TLSv1.3
+   suite de cifrado: TLS_AES_256_GCM_SHA384
+   certificado    : autofirmado CN=localhost (presente y aceptado por el cliente)
+
+== 2. Descarga del binario firmado ==
+   GET /app-release.apk -> HTTP/1.0 200 OK
+   bytes recibidos      : 2534843
+   coincide con el APK  : True
+
+== 3. Pagina de descarga ==
+   GET / -> HTTP/1.0 200 OK | bytes: 5831
+
+== 4. Notas de la version ==
+   GET /RELEASE_NOTES_v1.0.md -> HTTP/1.0 200 OK | bytes: 2906
+
+RESULTADO: paquete servido EXCLUSIVAMENTE cifrado por TLS; ningun byte viaja en claro.

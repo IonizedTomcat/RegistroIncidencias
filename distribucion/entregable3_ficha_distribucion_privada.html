@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Entregable 3 · Ficha Técnica de Distribución Privada · Práctica 2</title>
+<style>
+  @page { size: A4; margin: 17mm 15mm 15mm 15mm; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI",system-ui,sans-serif; color:#1e293b; font-size:10.3pt; line-height:1.55; }
+  h1 { font-size:18pt; color:#0f3d5e; margin:0 0 6px; }
+  h2 { font-size:13.5pt; color:#0f3d5e; margin:24px 0 9px; padding-bottom:5px; border-bottom:2px solid #00897b; }
+  h3 { font-size:11pt; color:#1a5c8a; margin:15px 0 6px; }
+  p { margin:0 0 8px; }
+  code { background:#e2e8f0; padding:1px 5px; border-radius:4px; font-family:Consolas,monospace; font-size:9pt; color:#0f172a; }
+  pre { background:#0f172a; color:#e2e8f0; padding:9px 11px; border-radius:8px; font-family:Consolas,monospace;
+        font-size:8.4pt; line-height:1.4; white-space:pre-wrap; }
+  .banda { background:linear-gradient(135deg,#0b2c44 0%,#144e75 60%,#00695c 100%); color:#fff; padding:22px 20px;
+           border-radius:12px; border-bottom:5px solid #f59e0b; }
+  .banda .org { font-size:12pt; font-weight:700; text-transform:uppercase; letter-spacing:.4px; }
+  .banda .sub { font-size:9.2pt; color:#cbd5e1; }
+  .badge { display:inline-block; background:rgba(245,158,11,.18); border:1px solid #f59e0b; color:#b45309;
+           font-size:8.4pt; font-weight:700; padding:4px 12px; border-radius:999px; text-transform:uppercase;
+           margin:16px 0 8px; }
+  table { width:100%; border-collapse:collapse; font-size:8.9pt; margin:9px 0 14px; }
+  th { background:#0f3d5e; color:#fff; text-align:left; padding:6px 7px; border:1px solid #0f3d5e; }
+  td { border:1px solid #cbd5e1; padding:5px 7px; vertical-align:top; }
+  tr:nth-child(even) td { background:#f8fafc; }
+  .ficha td.k { background:#f1f5f9; font-weight:600; width:32%; color:#0f3d5e; }
+  .callout { background:#e0f2f1; border-left:5px solid #00897b; padding:9px 12px; border-radius:0 8px 8px 0; margin:9px 0 13px; }
+  .warn { background:#fef3c7; border-left:5px solid #f59e0b; padding:9px 12px; border-radius:0 8px 8px 0; margin:9px 0 13px; }
+  .ok { color:#047857; font-weight:700; }
+  .sel { background:#e0f2f1 !important; font-weight:600; }
+  .callout strong,.warn strong { display:block; margin-bottom:3px; color:#0f3d5e; }
+  .diagrama { background:#f8fafc; border:1px solid #cbd5e1; border-radius:12px; padding:12px; margin:10px 0 6px;
+              text-align:center; overflow-x:auto; page-break-inside:avoid; }
+  .pie { font-size:8.4pt; color:#475569; font-style:italic; margin:0 0 14px; text-align:left; }
+  ul,ol { margin:5px 0 11px; padding-left:19px; }
+  li { margin-bottom:3px; }
+  .pag { page-break-before:always; }
+  .firma { margin-top:24px; border-top:1px solid #cbd5e1; padding-top:12px; font-size:9.2pt; }
+  .num { display:inline-block; background:#0f3d5e; color:#fff; width:20px; height:20px; border-radius:50%;
+         text-align:center; line-height:20px; font-size:8.4pt; font-weight:700; margin-right:6px; }
+</style>
+</head>
+<body>
+
+<div class="banda">
+  <div class="org">Universidad Tecnológica de la Costa</div>
+  <div class="sub">Dirección de Tecnologías de la Información (DITI)</div>
+  <hr style="border:none;border-top:1px solid rgba(255,255,255,.25);margin:12px 0">
+  <div class="sub">Asignatura: <strong style="color:#fff">Desarrollo Móvil Integral</strong> ·
+  Profesor: <strong style="color:#fff">MIA. César Geovanni Machuca Pereida</strong></div>
+</div>
+<div class="badge">Práctica 2 · Tema 3.3 · Entregable 3 · Subtema 3.3.3</div>
+<h1>Ficha Técnica de Arquitectura de Liberación — Modo Privado</h1>
+<p style="color:#475569">Plan de distribución organizacional: migración de la aplicación desde el
+<strong>Modo Interno</strong> hacia un <strong>Modo Privado</strong> dirigido exclusivamente a los miembros
+de una institución, oculta del catálogo público.</p>
+
+<table class="ficha">
+  <tr><td class="k">Aplicación</td><td><strong>Registro de Incidencias</strong> ·
+      <code>com.example.incidencias</code></td></tr>
+  <tr><td class="k">Paquetes disponibles</td>
+      <td><code>app-release.aab</code> — 3.03 MB (3,180,499 bytes) ·
+          <code>app-release.apk</code> — 2.42 MB (2,534,843 bytes)</td></tr>
+  <tr><td class="k">Versión</td><td><code>versionName 1.0</code> · <code>versionCode 1</code></td></tr>
+  <tr><td class="k">Firma de carga</td><td><code>CN=Registro de Incidencias, OU=DITI,
+      O=Universidad Tecnologica de la Costa, L=Tepic, ST=Nayarit, C=MX</code><br>
+      SHA-256 <code>92:C2:13:87:EA:B7:E8:A7:C8:B3:64:9C:35:F2:C7:C0:3C:15:CC:28:C4:89:8C:12:97:84:93:AB:B4:E9:B1:62</code></td></tr>
+  <tr><td class="k">Estado actual</td><td><strong>Modo Interno</strong> (paquete firmado y canal de pruebas
+      controladas)</td></tr>
+  <tr><td class="k">Estado objetivo</td><td><strong>Modo Privado</strong> institucional</td></tr>
+  <tr><td class="k">Fecha</td><td>29 de noviembre de 2026</td></tr>
+</table>
+
+<!-- ================================================================ -->
+<h2>1. Diagnóstico: del Modo Interno al Modo Privado</h2>
+
+<table>
+  <tr><th style="width:22%">Dimensión</th><th style="width:39%">Modo Interno (estado actual)</th>
+      <th style="width:39%">Modo Privado (estado objetivo)</th></tr>
+  <tr><td><strong>Visibilidad</strong></td>
+      <td>Paquete accesible mediante enlace directo o lista cerrada de testers</td>
+      <td><strong>Oculta del catálogo público</strong>; no aparece en búsquedas de la tienda</td></tr>
+  <tr><td><strong>Población</strong></td>
+      <td>Pruebas: hasta 100 testers en Firebase App Distribution / 100 en pruebas internas de Play</td>
+      <td>Sólo miembros de la institución con cuentas verificadas</td></tr>
+  <tr><td><strong>Gestión</strong></td>
+      <td>El desarrollador invita por correo</td>
+      <td>La institución administra usuarios, grupos y dispositivos desde una consola central</td></tr>
+  <tr><td><strong>Actualizaciones</strong></td>
+      <td>Manual y con riesgo de desincronización</td>
+      <td>Automáticas, controladas por rastros (<em>tracks</em>) y porcentaje de despliegue</td></tr>
+  <tr><td><strong>Sofisticación</strong></td>
+      <td>Sin administración de dispositivos</td>
+      <td>Integración con <em>MDM/EMM</em>: instalación remota, bloqueo, borrado selectivo</td></tr>
+</table>
+
+<!-- ================================================================ -->
+<h2>2. Comparativa de canales para el Modo Privado</h2>
+
+<table>
+  <tr>
+    <th style="width:17%">Criterio</th>
+    <th style="width:28%">Google Play Privado<br>(Managed Google Play)</th>
+    <th style="width:28%">Apple Business Manager<br>(ABM) + VPP/Programa</th>
+    <th style="width:27%">MDM / EEM<br>(Microsoft Intune · Jamf)</th>
+  </tr>
+  <tr><td><strong>Plataforma</strong></td><td>Android / ChromeOS</td><td>iOS · iPadOS · macOS</td>
+      <td>Android · iOS · Windows · macOS</td></tr>
+  <tr><td><strong>Visibilidad</strong></td>
+      <td>Aplicación privada: <strong>no aparece</strong> en la búsqueda pública</td>
+      <td>App no distribuida en la App Store pública; se asigna por organización</td>
+      <td>Sin tienda pública: el paquete se distribuye por el propio MDM</td></tr>
+  <tr><td><strong>Control de acceso</strong></td>
+      <td>Organización y dominio verificados; grupos de usuarios y de dispositivos; aprobación de apps por
+      el administrador</td>
+      <td>Cuentas federadas del dominio institucional; asignación por <em>Managed Apple ID</em></td>
+      <td>Listas de permitidos por IMEI/número de serie o por cuenta; <em>app wrapping</em> y perfiles
+      corporativos</td></tr>
+  <tr><td><strong>Requisitos</strong></td>
+      <td>Cuenta de desarrollador Google Play (25 USD, pago único) + organización administrada de Google
+      Workspace</td>
+      <td>Cuenta organizacional de Apple (DUNS) y, para apps a medida, Apple Developer Enterprise o
+      distribución mediante <em>Custom Apps</em></td>
+      <td>Licencia del MDM (Intune por usuario/mes; Jamf por dispositivo)</td></tr>
+  <tr><td><strong>Firma</strong></td>
+      <td><strong>Play App Signing</strong> obligatorio: Google custodia la clave de producción</td>
+      <td>Certificado de firma de la organización gestionado en ABM/Apple Developer</td>
+      <td>Firma local de <code>.apk</code>/<code>.ipa</code> gestionada por la institución</td></tr>
+  <tr><td><strong>Actualizaciones</strong></td>
+      <td>Rastros (<em>tracks</em>), despliegue escalonado y retroceso</td>
+      <td>Nueva versión asignada automáticamente por la organización</td>
+      <td>Empujado por políticas; control total de cuándo se aplica</td></tr>
+  <tr class="sel"><td><strong>Idoneidad para escuela<br>(Android mayoritario)</strong></td>
+      <td>✅ <strong>Muy alta</strong>: nace para escuelas, integración nativa con Classroom y ChromeOS</td>
+      <td>Media si la institución no usa Apple</td>
+      <td>✅ <strong>Alta</strong> si además hay iOS/Windows o se necesita control fino de dispositivos</td></tr>
+</table>
+
+<div class="callout"><strong>Canal seleccionado: Google Play Privado (Managed Google Play) + MDM de respaldo
+(Microsoft Intune)</strong>
+<strong>Justificación:</strong> el paquete objetivo de esta práctica es <strong>Android</strong>
+(<code>.aab</code>, <code>minSdk 30</code>), por lo que <em>Managed Google Play</em> ofrece de forma nativa
+la privacidad del catálogo, la verificación de dominio y la instalación remota con el menor costo
+operativo. <em>Microsoft Intune</em> se adopta como <strong>capa complementaria</strong> para aplicar
+políticas (bloqueo de pantalla, borrado selectivo) y cubrir los equipos iOS/Windows que la institución
+pueda tener. Si toda la institución fuera Apple, el canal equivalente sería <em>Apple Business Manager</em>
+con <em>Custom Apps</em>.</div>
+
+<!-- ================================================================ -->
+<div class="pag"></div>
+<h2>3. Arquitectura del flujo de liberación</h2>
+
+<div class="diagrama">
+<svg width="760" height="300" viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" role="img"
+     aria-label="Arquitectura de liberación Modo Interno a Modo Privado">
+  <!-- Fase interna -->
+  <rect x="10" y="20" width="215" height="115" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="117" y="45" text-anchor="middle" fill="#b45309" font-size="13" font-weight="bold">MODO INTERNO</text>
+  <text x="117" y="68" text-anchor="middle" fill="#334155" font-size="11">Código → Gradle assembleRelease</text>
+  <text x="117" y="86" text-anchor="middle" fill="#334155" font-size="11">R8 + keystore DITI</text>
+  <text x="117" y="104" text-anchor="middle" fill="#334155" font-size="11">app-release.aab (3.03 MB)</text>
+  <text x="117" y="122" text-anchor="middle" fill="#334155" font-size="11">Release Notes + testers</text>
+
+  <!-- flecha 1 -->
+  <path d="M228 78 L262 78" stroke="#0f3d5e" stroke-width="3"/>
+  <polygon points="262,78 254,73 254,83" fill="#0f3d5e"/>
+  <text x="245" y="66" text-anchor="middle" fill="#0f3d5e" font-size="9" font-weight="bold">subida</text>
+
+  <!-- firma/consola -->
+  <rect x="266" y="20" width="205" height="115" rx="12" fill="#e0f2f1" stroke="#00897b" stroke-width="2"/>
+  <text x="368" y="45" text-anchor="middle" fill="#00695c" font-size="13" font-weight="bold">PLAY APP SIGNING</text>
+  <text x="368" y="68" text-anchor="middle" fill="#334155" font-size="11">Custodia de la clave de producción</text>
+  <text x="368" y="86" text-anchor="middle" fill="#334155" font-size="11">Rastros: interno → pruebas</text>
+  <text x="368" y="104" text-anchor="middle" fill="#334155" font-size="11">Despliegue escalonado</text>
+  <text x="368" y="122" text-anchor="middle" fill="#334155" font-size="11">Control de versiones (versionCode)</text>
+
+  <!-- flecha 2 -->
+  <path d="M474 78 L508 78" stroke="#0f3d5e" stroke-width="3"/>
+  <polygon points="508,78 500,73 500,83" fill="#0f3d5e"/>
+  <text x="491" y="66" text-anchor="middle" fill="#0f3d5e" font-size="9" font-weight="bold">asigna</text>
+
+  <!-- tienda privada -->
+  <rect x="512" y="20" width="238" height="115" rx="12" fill="#f1f5f9" stroke="#1a5c8a" stroke-width="2"/>
+  <text x="631" y="45" text-anchor="middle" fill="#0f3d5e" font-size="13" font-weight="bold">GOOGLE PLAY PRIVADO</text>
+  <text x="631" y="68" text-anchor="middle" fill="#334155" font-size="11">Organización + dominio verificado</text>
+  <text x="631" y="86" text-anchor="middle" fill="#334155" font-size="11">App oculta del catálogo público</text>
+  <text x="631" y="104" text-anchor="middle" fill="#334155" font-size="11">Sólo cuentas institucionales</text>
+  <text x="631" y="122" text-anchor="middle" fill="#334155" font-size="11">Grupos de usuarios/dispositivos</text>
+
+  <!-- MDM -->
+  <rect x="266" y="165" width="205" height="115" rx="12" fill="#e8eef5" stroke="#0f3d5e" stroke-width="2"/>
+  <text x="368" y="190" text-anchor="middle" fill="#0f3d5e" font-size="13" font-weight="bold">MDM · INTUNE</text>
+  <text x="368" y="213" text-anchor="middle" fill="#334155" font-size="11">Políticas y perfiles</text>
+  <text x="368" y="231" text-anchor="middle" fill="#334155" font-size="11">Instalación remota</text>
+  <text x="368" y="249" text-anchor="middle" fill="#334155" font-size="11">Bloqueo / borrado selectivo</text>
+  <text x="368" y="267" text-anchor="middle" fill="#334155" font-size="11">Cumplimiento de dispositivos</text>
+
+  <!-- flechas MDM -->
+  <path d="M474 155 L600 140" stroke="#0f3d5e" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M368 145 L368 162" stroke="#0f3d5e" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <!-- dispositivos -->
+  <rect x="512" y="165" width="238" height="115" rx="12" fill="#e0f2f1" stroke="#00897b" stroke-width="2"/>
+  <text x="631" y="190" text-anchor="middle" fill="#00695c" font-size="13" font-weight="bold">DISPOSITIVOS</text>
+  <text x="631" y="213" text-anchor="middle" fill="#334155" font-size="11">Cuentas administradas</text>
+  <text x="631" y="231" text-anchor="middle" fill="#334155" font-size="11">Solo alumnos y personal</text>
+  <text x="631" y="249" text-anchor="middle" fill="#334155" font-size="11">App instalada por política</text>
+  <text x="631" y="267" text-anchor="middle" fill="#334155" font-size="11">Actualización automática</text>
+
+  <path d="M631 140 L631 162" stroke="#0f3d5e" stroke-width="3"/>
+  <polygon points="631,165 626,157 636,157" fill="#0f3d5e"/>
+</svg>
+<div class="pie">Figura 1. Arquitectura de liberación: del paquete interno firmado a la distribución privada
+institucional con MDM como capa de políticas.</div>
+</div>
+
+<h3>3.1 Recorrido de una versión</h3>
+<ol>
+  <li><span class="num">1</span><strong>Compilación:</strong> <code>gradlew bundleRelease</code> produce el
+  <code>.aab</code> firmado con el keystore de la DITI; R8 ofusca y reduce el tamaño.</li>
+  <li><span class="num">2</span><strong>Publicación en rastro interno:</strong> carga en Google Play Console,
+  validación de integridad y de políticas (formulario de permisos y Data Safety del <em>Entregable 2</em>).</li>
+  <li><span class="num">3</span><strong>Play App Signing:</strong> Google firma el artefacto definitivo con
+  la clave de producción que custodia; la clave de carga local conserva la huella declarada en esta ficha.</li>
+  <li><span class="num">4</span><strong>Asignación privada:</strong> la app se publica en <em>Managed Google
+  Play</em> y se asigna a los grupos de la organización; <strong>no se muestra en el buscador público</strong>.</li>
+  <li><span class="num">5</span><strong>Instalación:</strong> los dispositivos con cuentas administradas la
+  reciben vía MDM (o el usuario la ve disponible en su catálogo corporativo).</li>
+  <li><span class="num">6</span><strong>Operación:</strong> telemetría de cumplimiento desde el MDM y rastros
+  de despliegue para eventual retroceso.</li>
+</ol>
+
+<!-- ================================================================ -->
+<div class="pag"></div>
+<h2>4. Tabla de especificaciones del plan</h2>
+<p>Dimensión exigida por el enunciado, desarrollada por el alumno:</p>
+
+<table>
+  <tr><th style="width:22%">Dimensión del Plan</th><th style="width:78%">Especificación</th></tr>
+  <tr>
+    <td><strong>1. Canal de distribución<br>elegido</strong></td>
+    <td>
+      <p><strong>Google Play Privado (Managed Google Play)</strong> como canal principal, por ser Android el
+      destino del paquete (<code>.aab</code>, <code>minSdk 30</code>), ofrecer la app <strong>oculta del
+      catálogo público</strong> y permitir la verificación de dominio institucional.</p>
+      <p><strong>Alternativas comparadas:</strong></p>
+      <ul>
+        <li><em>Apple Business Manager</em>: se descarta como canal principal por tratarse de una app
+        Android; queda como ruta si la institución adopta iPad/iPhone, usando <em>Custom Apps</em>.</li>
+        <li><em>MDM (Microsoft Intune / Jamf)</em>: se adopta <strong>como capa complementaria</strong> para
+        políticas de dispositivo, instalación remota y borrado selectivo; es además el respaldo si algún
+        equipo no participa de Managed Play.</li>
+      </ul>
+      <p>Criterio de selección: cobertura del parque Android, costo operativo, control de catálogo e
+      integración con el directorio institucional.</p>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>2. Control de acceso<br>y cuentas</strong></td>
+    <td>
+      <ul>
+        <li><strong>Dominio institucional verificado</strong> en Google Workspace; todos los usuarios de la
+        organización pasan a ser <em>cuentas administradas</em>.</li>
+        <li>La app se asigna <strong>sólo a los grupos</strong> «Alumnado» y «Personal DITI» de la OU
+        correspondiente; el administrador aprueba la aplicación una sola vez.</li>
+        <li><strong>Sin cuenta institucional no hay descarga</strong>: los correos personales quedan fuera
+        de la organización y por tanto fuera del catálogo privado.</li>
+        <li>Los dispositivos deben estar <strong>inscritos/enrolados</strong> en el MDM; Intune aplica
+        políticas de cumplimiento antes de permitir la instalación.</li>
+        <li>Revocación instantánea: quitar la app del grupo la retira de los dispositivos gestionados.</li>
+        <li>Autenticación con MFA y bloqueo de sesión heredado de la organización.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>3. Requisitos de firma<br>y empaquetado</strong></td>
+    <td>
+      <ul>
+        <li><strong>Formato Android: <code>.aab</code></strong> (obligatorio para publicar en Play);
+        se conserva el <code>.apk</code> firmado para instalación directa vía MDM/HTTPS.</li>
+        <li><strong>iOS: <code>.ipa</code></strong> firmado con el certificado de distribución de la
+        organización, entregado por ABM/MDM.</li>
+        <li><strong>Clave de carga</strong>: keystore institucional de la DITI — RSA 2048, alias
+        <code>incidencias</code>, SHA-256 <code>92:C2:13:87…B1:62</code>. Su custodia exige cofrase y
+        respaldo cifrado; <strong>nunca se versiona en Git</strong> (está en <code>.gitignore</code>).</li>
+        <li><strong>Play App Signing</strong>: la clave de producción la custodia Google; se documenta la
+        huella pública para verificación y se prepara el proceso de <em>rotación de llaves</em> ante pérdida
+        o compromiso.</li>
+        <li><code>versionCode</code> incremental obligatorio (1, 2, 3…) e <code>versionName</code> semántico
+        (<code>1.0</code>, <code>1.1</code>, <code>2.0</code>).</li>
+        <li>Integridad verificada con <code>apksigner verify --print-certs</code> antes de cada carga.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>4. Estrategia de<br>actualizaciones</strong></td>
+    <td>
+      <ul>
+        <li><strong>Rastros de publicación:</strong> <em>Interno</em> → <em>Pruebas</em> →
+        <em>Cerrado/Privado</em>; ninguna versión salta de rastro sin pasar por pruebas.</li>
+        <li><strong>Despliegue escalonado</strong>: 5 % → 20 % → 50 % → 100 % de la población, con ventana
+        de observación entre cada tramo para detectar regresiones antes del despliegue total.</li>
+        <li><strong>Correcciones urgentes (<em>hotfix</em>):</strong> se publican por el mismo rastro con un
+        <code>versionCode</code> superior y aceleran el escalonado; Play permite <strong>retroceso</strong> a
+        la versión anterior si el defecto es crítico.</li>
+        <li><strong>Sin interrupción de la operación:</strong> las actualizaciones se aplican en segundo
+        plano y no borran los datos privados de la app (mismo <code>applicationId</code> y firma); la app
+        almacena todo en <code>SharedPreferences</code>/archivo privado, por lo que no hay migraciones
+        destructivas.</li>
+        <li><strong>Ventana de mantenimiento:</strong> cambios funcionales sólo en horario escolar
+        no laboral; los avisos se envían por el canal institucional con las <em>Release Notes</em>.</li>
+        <li><strong>Control de versiones del código:</strong> etiqueta <code>vX.Y</code> en el repositorio
+        Git asociada a cada <code>versionCode</code> publicado, de modo que cualquier incidencia se pueda
+        reproducir con la versión exacta.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<!-- ================================================================ -->
+<div class="pag"></div>
+<h2>5. Plan de migración por etapas</h2>
+<table>
+  <tr><th style="width:8%">Etapa</th><th style="width:26%">Actividad</th><th style="width:26%">Responsable</th>
+      <th style="width:40%">Criterio de salida</th></tr>
+  <tr><td><strong>E0</strong></td><td>Cierre de la fase interna: <code>.aab</code> firmado, Release Notes y
+      Data Safety aprobados</td><td>Equipo de desarrollo (DITI)</td>
+      <td>Paquete verificado con <code>apksigner</code> y pruebas 17/17 en verde</td></tr>
+  <tr><td><strong>E1</strong></td><td>Alta en Google Play Console, cuenta de desarrollador y organización
+      de Google Workspace</td><td>Administrador de la institución</td>
+      <td>Dominio verificado y organización creada</td></tr>
+  <tr><td><strong>E2</strong></td><td>Formularios de cumplimiento: Data Safety, declaración de permisos,
+      política de privacidad publicada</td><td>DITI</td>
+      <td>Aprobación de políticas de Play</td></tr>
+  <tr><td><strong>E3</strong></td><td>Carga del <code>.aab</code> en rastro <em>interno</em> y pruebas con
+      el grupo piloto</td><td>DITI +3 evaluadores</td>
+      <td>Instalación correcta en ≥3 dispositivos</td></tr>
+  <tr><td><strong>E4</strong></td><td>Enrolamiento de dispositivos y asignación de la app en
+      <em>Managed Google Play</em> + Intune</td><td>TI / MDM</td>
+      <td>App disponible sólo para cuentas institucionales</td></tr>
+  <tr><td><strong>E5</strong></td><td>Publicación en modo <strong>Privado</strong> con despliegue
+      escalonado</td><td>Administrador Play</td>
+      <td>100 % de la población objetivo, app invisible en búsqueda pública</td></tr>
+  <tr><td><strong>E6</strong></td><td>Operación y mejora continua (rastros, hotfix, rotación de llaves)</td>
+      <td>DITI</td><td>Plan de actualizaciones ejecutado trimestralmente</td></tr>
+</table>
+
+<h3>5.1 Matriz de riesgos</h3>
+<table>
+  <tr><th style="width:30%">Riesgo</th><th style="width:12%">Impacto</th><th>Mitigación</th></tr>
+  <tr><td>Pérdida o filtración del keystore de carga</td><td>Alto</td>
+      <td>Cofrase con contraseña distinta, copia cifrada fuera de línea y proceso de rotación de llaves en
+      Play App Signing</td></tr>
+  <tr><td>Rechazo en revisión por permisos mal justificados</td><td>Alto</td>
+      <td>Matriz de justificación del <em>Entregable 2</em> anexa a la publicación; solicitud JIT ya
+      implementada</td></tr>
+  <tr><td>Fuga de la app al catálogo público</td><td>Medio</td>
+      <td>Publicación sólo en <em>Managed Google Play</em>; comprobación periódica en ventana anónima de la
+      tienda</td></tr>
+  <tr><td>Actualización defectuosa en el aula</td><td>Medio</td>
+      <td>Despliegue escalonado con ventana de observación y retroceso a la versión anterior</td></tr>
+  <tr><td>Dispositivos personales sin gestionar</td><td>Medio</td>
+      <td>Política de acceso condicionada al enrolamiento en el MDM</td></tr>
+</table>
+
+<h2>6. Verificación técnica de los paquetes</h2>
+<pre>&gt; gradlew bundleRelease
+BUILD SUCCESSFUL   app-release.aab   3,180,499 bytes  (3.03 MB)
+&gt; gradlew assembleRelease
+BUILD SUCCESSFUL   app-release.apk   2,534,843 bytes  (2.42 MB)
+
+&gt; apksigner verify --print-certs app-release.apk
+Signer #1 certificate DN: CN=Registro de Incidencias, OU=DITI,
+        O=Universidad Tecnologica de la Costa, L=Tepic, ST=Nayarit, C=MX
+Signer #1 certificate SHA-256 digest: 92c21387eab7e8a7c8b3649c35f2c7c03c15cc28c4898c12978493abb4e9b162
+Signature algorithm name: SHA256withRSA (minSDK 30) · Public key: RSA 2048</pre>
+
+<div class="firma">
+  <p><strong>Conclusión.</strong> La migración de Modo Interno a Modo Privado no exige reescribir la
+  aplicación: se resuelve en la capa de distribución (firma institucional, rastros y catálogo privado) y en
+  la capa de control (dominio verificado, grupos y MDM). La combinación seleccionada garantiza que la
+  aplicación esté disponible <strong>sólo</strong> para la comunidad institucional, con actualizaciones
+  controladas y trazabilidad completa de versiones.</p>
+  <p>Alumno(a): «<em>escribe aquí tu nombre completo</em>» · Tepic, Nayarit, 29 de noviembre de 2026</p>
+</div>
+
+</body>
+</html>
