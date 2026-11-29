@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Fotografías capturadas con la cámara (caché temporal) -->
+    <cache-path
+        name="fotos"
+        path="fotos/" />
+    <!-- Imágenes elegidas con el Photo Picker, copiadas a la app -->
+    <files-path
+        name="imagenes"
+        path="imagenes/" />
+</paths>

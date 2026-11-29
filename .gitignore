@@ -1,0 +1,32 @@
+# ---------------------------------------------------------------
+#  Registro de Incidencias — Práctica 1 (Unidad 3)
+#  Archivos que NO se suben al repositorio
+# ---------------------------------------------------------------
+
+# Compilaciones
+*.apk
+*.aab
+*.ap_
+*.dex
+build/
+.gradle/
+app/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Datos sensibles de la firma Release (el keystore y su contraseña
+# NUNCA se publican; cada quien genera el suyo)
+keystore.properties
+*.keystore
+*.jks
+
+# Informes de pruebas generados
+app/build/reports/
+app/build/test-results/

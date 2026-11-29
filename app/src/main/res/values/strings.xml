@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Registro de Incidencias</string>
+
+    <!-- Encabezado -->
+    <string name="titulo_app">Registro de Incidencias</string>
+    <string name="subtitulo_app">Reporta, calcula y georreferencia cada incidencia</string>
+    <string name="resumen_incidencias">Incidencias</string>
+    <string name="resumen_monto">Monto acumulado</string>
+
+    <!-- Formulario -->
+    <string name="label_titulo">Título de la incidencia</string>
+    <string name="hint_titulo">Ej. Fuga en el salón 302</string>
+    <string name="label_descripcion">Descripción</string>
+    <string name="hint_descripcion">Describe lo que ocurrió</string>
+    <string name="label_materiales">Materiales (MXN)</string>
+    <string name="label_horas">Horas</string>
+    <string name="label_tarifa">Tarifa/hora (MXN)</string>
+    <string name="label_prioridad">Prioridad</string>
+    <string name="prio_baja">Baja</string>
+    <string name="prio_media">Media</string>
+    <string name="prio_alta">Alta</string>
+
+    <!-- Botones de evidencia -->
+    <string name="action_foto">Tomar foto</string>
+    <string name="action_galeria">Galería</string>
+    <string name="action_ubicacion">Ubicación</string>
+    <string name="action_guardar">Guardar incidencia</string>
+    <string name="action_ajustes">Ir a ajustes</string>
+    <string name="action_vaciar">Vaciar lista</string>
+
+    <!-- Permisos -->
+    <string name="permiso_camara_titulo">Se necesita la cámara</string>
+    <string name="permiso_camara_mensaje">Para tomar la foto de la incidencia autoriza el acceso a la cámara.</string>
+    <string name="permiso_ubicacion_titulo">Se necesita tu ubicación</string>
+    <string name="permiso_ubicacion_mensaje">Para georreferenciar la incidencia autoriza el acceso a la ubicación.</string>
+    <string name="permiso_rechazado">La aplicación no se cierra: esa función queda deshabilitada hasta que la actives desde los ajustes del sistema.</string>
+    <string name="permiso_camara_off">Cámara deshabilitada</string>
+    <string name="permiso_ubicacion_off">Ubicación deshabilitada</string>
+    <string name="permiso_camara_titulo_off">Acceso a la cámara bloqueado</string>
+    <string name="permiso_ubicacion_titulo_off">Acceso a la ubicación bloqueado</string>
+
+    <!-- Mensajes -->
+    <string name="foto_tomada">Foto capturada con la cámara</string>
+    <string name="foto_elegida">Imagen elegida con el Photo Picker (sin permiso de galería)</string>
+    <string name="ubicacion_ok">Ubicación obtenida</string>
+    <string name="ubicacion_error">No se pudo obtener la ubicación</string>
+    <string name="camara_no_disponible">Este equipo no tiene aplicación de cámara</string>
+    <string name="guardada">Incidencia guardada</string>
+    <string name="lista_vacia">Aún no hay incidencias registradas</string>
+
+    <!-- Errores de validación -->
+    <string name="error_titulo">Escribe un título para la incidencia</string>
+    <string name="error_materiales">Costo de materiales inválido</string>
+    <string name="error_horas">Horas inválidas (0 o más)</string>
+    <string name="error_tarifa">Tarifa inválida (0 o más)</string>
+
+    <!-- Desglose de cálculo -->
+    <string name="lbl_materiales">Materiales</string>
+    <string name="lbl_mano_obra">Mano de obra</string>
+    <string name="lbl_recargo">Recargo por prioridad</string>
+    <string name="lbl_subtotal">Subtotal</string>
+    <string name="lbl_iva">IVA (16 %)</string>
+    <string name="lbl_total">Total</string>
+    <string name="lbl_impacto">Impacto</string>
+    <string name="lbl_ubicacion">Ubicación</string>
+    <string name="sin_foto">Sin foto</string>
+    <string name="sin_ubicacion">Sin ubicación</string>
+    <string name="lbl_fecha">Fecha</string>
+
+    <!-- Catálogo de impacto -->
+    <string name="impacto_bajo">Impacto bajo</string>
+    <string name="impacto_medio">Impacto medio</string>
+    <string name="impacto_alto">Impacto alto</string>
+
+    <!-- Aviso técnico -->
+    <string name="aviso_picker">Photo Picker nativo: no se solicita ningún permiso de galería</string>
+
+    <!-- Formulario y evidencias -->
+    <string name="formulario_titulo">Nueva incidencia</string>
+    <string name="evidencias_titulo">Evidencia (se pide el permiso al tocar el botón)</string>
+    <string name="action_cerrar">Cerrar</string>
+    <string name="error_imagen">No se pudo cargar la imagen elegida</string>
+</resources>
