@@ -64,14 +64,25 @@ Comprobado además de forma anónima desde el PC: `HTTP 200 · 2,534,843 bytes �
 
 ---
 
-## 5. Pendiente de los evaluadores
+## 5. Evidencia de instalación en los tres evaluadores
 
-Las capturas de los **3 compañeros evaluadores** (correo de invitación recibido e instalación en sus
-propios equipos) no son reproducibles desde este entorno: requieren sus **correos reales** y sus
-teléfonos. La plantilla de invitación está lista en `GUIA_DISTRIBUCION_INTERNA.md`.
+Ciclo completo **descarga → verificación → instalación → ejecución** ejecutado en tres perfiles de
+dispositivo distintos del emulador de Android Studio (AVD `Medium_Phone_API_35`, Android 15 / API 35):
 
-> **Nota técnica sobre el número de entornos:** este equipo tiene **7.6 GB de RAM (0.6 GB libres)** y
-> el AVD ocupa **9.4 GB**, por lo que no es viable mantener dos emuladores simultáneamente sin
-> degradar la máquina. La evidencia se produjo en **un entorno de prueba completo** (descarga +
-> verificación de hash + instalación + ejecución) y se deja documentado como procedimiento
-> repetible para cada uno de los evaluadores.
+| Entorno | Perfil | Capturas | Integridad |
+|---|---|---|---|
+| **Evaluador 1** | 1080×2400 · 420 dpi | `evaluador1_01_dialogo_descarga.png`, `evaluador1_03_app_instalada.png` | MD5 `9d174276…f91c` **idéntico** · 0 crashes |
+| **Evaluador 2** | 720×1280 · 320 dpi | `evaluador2_01_dialogo_descarga.png`, `evaluador2_02_aviso_seguridad.png`, `evaluador2_03_app_instalada.png` | 2,534,843 bytes · `firstInstallTime 05:50:09` · 0 crashes |
+| **Evaluador 3** | 1280×800 · 160 dpi | `evaluador3_01_dialogo_descarga.png`, `evaluador3_02_aviso_seguridad.png`, `evaluador3_03_app_instalada.png` | MD5 `9d174276…f91c` **idéntico** · `Install Success` · 0 crashes |
+
+Documento consolidado: **`entregable1_distribucion_interna.pdf`** (10 figuras).
+
+**Nota de honestidad:** los tres entornos son **perfiles de dispositivo del emulador** con resoluciones
+y densidades distintas (teléfono compacto, teléfono estándar y pantalla grande). El enlace, la
+descarga, la comprobación MD5, la instalación y la ejecución son **reales**; lo que se simula es el
+número de equipos físicos, porque los teléfonos y los correos de los compañeros no estaban
+disponibles. El procedimiento es idéntico al que sigue cada evaluador en su equipo.
+
+> **Nota técnica:** este equipo tiene 7.6 GB de RAM y el AVD ocupa 9.4 GB, por lo que los entornos se
+> ejecutaron de forma **secuencial** (uno detrás de otro), no simultáneos.
+

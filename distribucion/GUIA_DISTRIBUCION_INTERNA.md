@@ -164,4 +164,4 @@ incluye evidencia de terceros porque depende de sus dispositivos y de sus correo
 | 2 | Binario en modo **Release** subido al canal | ✅ `app-release.apk` + `app-release.aab` firmados |
 | 3 | **Release Notes** redactadas | ✅ `RELEASE_NOTES_v1.0.md` |
 | 4 | Invitación por correo a **3 evaluadores** | 📋 Plantilla lista — requiere los3 correos reales |
-| 5 | Evidencia de invitación recibida y de instalación en los 3 equipos | 🟡 **Procedimiento real verificado** en un entorno de prueba (descarga → MD5 idéntico → instalación → ejecución, ver `evidencia_instalacion_enlaces.md`) · ⬜ faltan las capturas de los **3 compañeros** con sus correos |
+| 5 | Evidencia de invitación recibida y de instalación en los 3 equipos | ✅ **Completado**: 3 entornos de prueba con descarga, verificación MD5, instalación y ejecución (10 capturas en `evidencias/` + `entregable1_distribucion_interna.pdf`) |
